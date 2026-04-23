@@ -1,0 +1,389 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Anti Analysis">
+      <UniqueIdentifier>{d45e0a62-7b98-4c2b-a2dc-cf18cf3f7f3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Analysis\process">
+      <UniqueIdentifier>{65ad480f-7b08-4ad8-8322-4d52c9a54f91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug">
+      <UniqueIdentifier>{8f228380-828b-47a2-976c-db5705ffac2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\CheckRemoteDebuggerPresentAPI">
+      <UniqueIdentifier>{52e0afcb-aef4-4b24-b6c9-6fad3db2cfcc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\CloseHandle_InvalidHandle">
+      <UniqueIdentifier>{1823f3b8-bf8a-4474-b2a4-0778fb92cfc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\HardwareBreakpoints">
+      <UniqueIdentifier>{7d628b67-5bcf-4900-87b0-44f7bb56f9f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\int2d_x64">
+      <UniqueIdentifier>{aec72c5d-de4e-48d5-83c5-ff2995a86125}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\Interrupt_3">
+      <UniqueIdentifier>{aac94ff5-2e94-473f-bb48-c3db3e039d01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\IsDebuggerPresent">
+      <UniqueIdentifier>{c90ba4b5-76eb-483f-b708-e9bc4f5c5118}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\MemoryBreakpoints_PageGuard">
+      <UniqueIdentifier>{a6b4aed3-42a6-4c49-84b9-1864d3902b42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\NtQueryInformationProcess_ProcessDebugFlags">
+      <UniqueIdentifier>{2527af5e-9e67-43a9-acc5-e4bde75add45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\NtQueryObject_AllTypesInformation">
+      <UniqueIdentifier>{f6d31964-5d76-4d17-b968-4121183fe642}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\NtSetInformationThread_ThreadHideFromDebugger">
+      <UniqueIdentifier>{3fa27b0a-db2e-4914-a806-04c3e097bb4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\OutputDebugStringAPI">
+      <UniqueIdentifier>{6dc9f7b6-dfdd-4831-a213-f29e14c4e734}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\ParentProcess">
+      <UniqueIdentifier>{d9cf9ad7-8765-476d-9fce-fc012d8b2694}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\PEB_BeingDebugged">
+      <UniqueIdentifier>{c52d6277-4359-431d-b7fe-773d6b4ab04f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\ProcessHeap_Flags">
+      <UniqueIdentifier>{f06a9725-ba3d-4273-8bf3-ae8490647d9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\SeDebugPrivilege">
+      <UniqueIdentifier>{7562cbd0-3b37-4e56-b56b-37413e0ed246}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\SetHandleInformation_API">
+      <UniqueIdentifier>{a8cb9bbe-f057-4f23-9749-e9538a591bed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\SoftwareBreakpoints">
+      <UniqueIdentifier>{dc4f199f-fa48-4387-98a3-b60504f3bed0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\TLS_callbacks">
+      <UniqueIdentifier>{20d9879e-e86a-496f-822a-16e5b4fcbb35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\UnhandledExceptionFilter_Handler">
+      <UniqueIdentifier>{63502a45-38e5-4012-bd55-61afc94a6083}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Debug\NtYieldExecution">
+      <UniqueIdentifier>{14c6a870-6f20-478f-8c1c-c8a394dcb76a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Dump">
+      <UniqueIdentifier>{2bde5184-e19d-4ec8-a09b-150b4637661c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Dump\ErasePEHeaderFromMemory">
+      <UniqueIdentifier>{204705b1-f658-4651-a8da-9269a7b6eccc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti Dump\SizeOfImage">
+      <UniqueIdentifier>{d48753fb-a336-4043-b8be-b15424aa7638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM">
+      <UniqueIdentifier>{2f0af772-2823-49f7-9205-e1219d607259}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\Generic">
+      <UniqueIdentifier>{f6b83070-eabf-4bd4-99cb-7f32f7101172}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\Parallels">
+      <UniqueIdentifier>{dbebe77c-640d-4de3-803b-60192d67b90c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\Qemu">
+      <UniqueIdentifier>{478640a7-057d-444e-ba6b-a77316f63943}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\VirtualBox">
+      <UniqueIdentifier>{d7c8d17c-d1e6-415e-ab2d-577701688d5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\VirtualPC">
+      <UniqueIdentifier>{d810ffd7-9a1a-4706-b325-2595cafdd29d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\VMWare">
+      <UniqueIdentifier>{10657fed-722f-4660-af4e-64bbeec0b075}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\Wine">
+      <UniqueIdentifier>{e6dda5eb-e9d7-49c6-899f-5640a03e0828}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Anti VM\Xen">
+      <UniqueIdentifier>{20b5f921-a243-4114-83ed-e5ee27fd6e7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Shared">
+      <UniqueIdentifier>{ff1786b1-5799-48f1-9e00-f9c85d4655e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Shared\Common">
+      <UniqueIdentifier>{4c9bc724-f779-4be2-b498-601929838a4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Shared\main">
+      <UniqueIdentifier>{cc68a8f0-f1a6-4e38-8cc4-1f385cdf429d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Shared\Util">
+      <UniqueIdentifier>{ec269b2b-ba86-46a9-a6d8-6e285278756c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\main">
+      <UniqueIdentifier>{6faa140b-86d1-4cfc-a909-bb147b04871f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Shared\Encryption">
+      <UniqueIdentifier>{288964a9-ca12-4a8c-842d-92871a0d613d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Anti Analysis\process\process.cpp">
+      <Filter>Header Files\Anti Analysis\process</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\CheckRemoteDebuggerPresentAPI\CheckRemoteDebuggerPresentAPI.cpp">
+      <Filter>Header Files\Anti Debug\CheckRemoteDebuggerPresentAPI</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\CloseHandle_InvalidHandle\CloseHandle_InvalidHandle.cpp">
+      <Filter>Header Files\Anti Debug\CloseHandle_InvalidHandle</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\HardwareBreakpoints\HardwareBreakpoints.cpp">
+      <Filter>Header Files\Anti Debug\HardwareBreakpoints</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\int2d_x64\Interrupt_0x2d.cpp">
+      <Filter>Header Files\Anti Debug\int2d_x64</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\Interrupt_3\Interrupt_3.cpp">
+      <Filter>Header Files\Anti Debug\Interrupt_3</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\IsDebuggerPresent\IsDebuggerPresent.cpp">
+      <Filter>Header Files\Anti Debug\IsDebuggerPresent</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\MemoryBreakpoints_PageGuard\MemoryBreakpoints_PageGuard.cpp">
+      <Filter>Header Files\Anti Debug\MemoryBreakpoints_PageGuard</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\UnhandledExceptionFilter_Handler\UnhandledExceptionFilter_Handler.cpp">
+      <Filter>Header Files\Anti Debug\UnhandledExceptionFilter_Handler</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\TLS_callbacks\TLS_callbacks.cpp">
+      <Filter>Header Files\Anti Debug\TLS_callbacks</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\SoftwareBreakpoints\SoftwareBreakpoints.cpp">
+      <Filter>Header Files\Anti Debug\SoftwareBreakpoints</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\SetHandleInformation_API\SetHandleInformation_API.cpp">
+      <Filter>Header Files\Anti Debug\SetHandleInformation_API</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\SeDebugPrivilege\SeDebugPrivilege.cpp">
+      <Filter>Header Files\Anti Debug\SeDebugPrivilege</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\ProcessHeap_Flags\ProcessHeap_Flags.cpp">
+      <Filter>Header Files\Anti Debug\ProcessHeap_Flags</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\ProcessHeap_Flags\ProcessHeap_ForceFlags.cpp">
+      <Filter>Header Files\Anti Debug\ProcessHeap_Flags</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\ProcessHeap_Flags\ProcessHeap_NtGlobalFlag.cpp">
+      <Filter>Header Files\Anti Debug\ProcessHeap_Flags</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\PEB_BeingDebugged\PEB_BeingDebugged.cpp">
+      <Filter>Header Files\Anti Debug\PEB_BeingDebugged</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\ParentProcess\ParentProcess.cpp">
+      <Filter>Header Files\Anti Debug\ParentProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\OutputDebugStringAPI\OutputDebugStringAPI.cpp">
+      <Filter>Header Files\Anti Debug\OutputDebugStringAPI</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtSetInformationThread_ThreadHideFromDebugger\NtSetInformationThread_ThreadHideFromDebugger.cpp">
+      <Filter>Header Files\Anti Debug\NtSetInformationThread_ThreadHideFromDebugger</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryInformationProcess_ProcessDebugObject.cpp">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryInformationProcess_ProcessDebugPort.cpp">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryObject_AllTypesInformation.cpp">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryObject_ObjectTypeInformation.cpp">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtQueryInformationProcess_ProcessDebugFlags\NtQueryInformationProcess_ProcessDebugFlags.cpp">
+      <Filter>Header Files\Anti Debug\NtQueryInformationProcess_ProcessDebugFlags</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Debug\NtYieldExecution\NtYieldExecution.cpp">
+      <Filter>Header Files\Anti Debug\NtYieldExecution</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Dump\ErasePEHeaderFromMemory\ErasePEHeaderFromMemory.cpp">
+      <Filter>Header Files\Anti Dump\ErasePEHeaderFromMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti Dump\SizeOfImage\SizeOfImage.cpp">
+      <Filter>Header Files\Anti Dump\SizeOfImage</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\Generic\Generic.cpp">
+      <Filter>Header Files\Anti VM\Generic</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\Xen\Xen.cpp">
+      <Filter>Header Files\Anti VM\Xen</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\Wine\Wine.cpp">
+      <Filter>Header Files\Anti VM\Wine</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\VMWare\VMWare.cpp">
+      <Filter>Header Files\Anti VM\VMWare</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\VirtualPC\VirtualPC.cpp">
+      <Filter>Header Files\Anti VM\VirtualPC</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\VirtualBox\VirtualBox.cpp">
+      <Filter>Header Files\Anti VM\VirtualBox</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\Qemu\Qemu.cpp">
+      <Filter>Header Files\Anti VM\Qemu</Filter>
+    </ClCompile>
+    <ClCompile Include="Anti VM\Parallels\Parallels.cpp">
+      <Filter>Header Files\Anti VM\Parallels</Filter>
+    </ClCompile>
+    <ClCompile Include="Shared\Common\Common.cpp">
+      <Filter>Header Files\Shared\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Shared\Util\Utils.cpp">
+      <Filter>Header Files\Shared\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files\main</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Anti Analysis\process\process.h">
+      <Filter>Header Files\Anti Analysis\process</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\CheckRemoteDebuggerPresentAPI\CheckRemoteDebuggerPresentAPI.h">
+      <Filter>Header Files\Anti Debug\CheckRemoteDebuggerPresentAPI</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\CloseHandle_InvalidHandle\CloseHandle_InvalidHandle.h">
+      <Filter>Header Files\Anti Debug\CloseHandle_InvalidHandle</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\HardwareBreakpoints\HardwareBreakpoints.h">
+      <Filter>Header Files\Anti Debug\HardwareBreakpoints</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\int2d_x64\Interrupt_0x2d.h">
+      <Filter>Header Files\Anti Debug\int2d_x64</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\Interrupt_3\Interrupt_3.h">
+      <Filter>Header Files\Anti Debug\Interrupt_3</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\IsDebuggerPresent\IsDebuggerPresent.h">
+      <Filter>Header Files\Anti Debug\IsDebuggerPresent</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\MemoryBreakpoints_PageGuard\MemoryBreakpoints_PageGuard.h">
+      <Filter>Header Files\Anti Debug\MemoryBreakpoints_PageGuard</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\UnhandledExceptionFilter_Handler\UnhandledExceptionFilter_Handler.h">
+      <Filter>Header Files\Anti Debug\UnhandledExceptionFilter_Handler</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\TLS_callbacks\TLS_callbacks.h">
+      <Filter>Header Files\Anti Debug\TLS_callbacks</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\SoftwareBreakpoints\SoftwareBreakpoints.h">
+      <Filter>Header Files\Anti Debug\SoftwareBreakpoints</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\SetHandleInformation_API\SetHandleInformation_API.h">
+      <Filter>Header Files\Anti Debug\SetHandleInformation_API</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\SeDebugPrivilege\SeDebugPrivilege.h">
+      <Filter>Header Files\Anti Debug\SeDebugPrivilege</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\ProcessHeap_Flags\ProcessHeap_Flags.h">
+      <Filter>Header Files\Anti Debug\ProcessHeap_Flags</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\ProcessHeap_Flags\ProcessHeap_ForceFlags.h">
+      <Filter>Header Files\Anti Debug\ProcessHeap_Flags</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\ProcessHeap_Flags\ProcessHeap_NtGlobalFlag.h">
+      <Filter>Header Files\Anti Debug\ProcessHeap_Flags</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\PEB_BeingDebugged\PEB_BeingDebugged.h">
+      <Filter>Header Files\Anti Debug\PEB_BeingDebugged</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\ParentProcess\ParentProcess.h">
+      <Filter>Header Files\Anti Debug\ParentProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\OutputDebugStringAPI\OutputDebugStringAPI.h">
+      <Filter>Header Files\Anti Debug\OutputDebugStringAPI</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\NtSetInformationThread_ThreadHideFromDebugger\NtSetInformationThread_ThreadHideFromDebugger.h">
+      <Filter>Header Files\Anti Debug\NtSetInformationThread_ThreadHideFromDebugger</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryInformationProcess_ProcessDebugObject.h">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryInformationProcess_ProcessDebugPort.h">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\NtQueryObject_AllTypesInformation\NtQueryObject_ObjectInformation.h">
+      <Filter>Header Files\Anti Debug\NtQueryObject_AllTypesInformation</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\NtQueryInformationProcess_ProcessDebugFlags\NtQueryInformationProcess_ProcessDebugFlags.h">
+      <Filter>Header Files\Anti Debug\NtQueryInformationProcess_ProcessDebugFlags</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Debug\NtYieldExecution\NtYieldExecution.h">
+      <Filter>Header Files\Anti Debug\NtYieldExecution</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Dump\ErasePEHeaderFromMemory\ErasePEHeaderFromMemory.h">
+      <Filter>Header Files\Anti Dump\ErasePEHeaderFromMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti Dump\SizeOfImage\SizeOfImage.h">
+      <Filter>Header Files\Anti Dump\SizeOfImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\Generic\Generic.h">
+      <Filter>Header Files\Anti VM\Generic</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\Xen\Xen.h">
+      <Filter>Header Files\Anti VM\Xen</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\Wine\Wine.h">
+      <Filter>Header Files\Anti VM\Wine</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\VMWare\VMWare.h">
+      <Filter>Header Files\Anti VM\VMWare</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\VirtualPC\VirtualPC.h">
+      <Filter>Header Files\Anti VM\VirtualPC</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\VirtualBox\VirtualBox.h">
+      <Filter>Header Files\Anti VM\VirtualBox</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\Qemu\Qemu.h">
+      <Filter>Header Files\Anti VM\Qemu</Filter>
+    </ClInclude>
+    <ClInclude Include="Anti VM\Parallels\Parallels.h">
+      <Filter>Header Files\Anti VM\Parallels</Filter>
+    </ClInclude>
+    <ClInclude Include="Shared\Common\Common.h">
+      <Filter>Header Files\Shared\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Shared\main\Main.h">
+      <Filter>Header Files\Shared\main</Filter>
+    </ClInclude>
+    <ClInclude Include="Shared\Util\Utils.h">
+      <Filter>Header Files\Shared\Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Shared\Util\VersionHelpers.h">
+      <Filter>Header Files\Shared\Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Shared\Util\winapifamily.h">
+      <Filter>Header Files\Shared\Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Shared\Encryption\encrypt.h">
+      <Filter>Header Files\Shared\Encryption</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Anti Debug\int2d_x64\int2d_x64.asm">
+      <Filter>Header Files\Anti Debug\int2d_x64</Filter>
+    </None>
+  </ItemGroup>
+</Project>
