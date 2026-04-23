@@ -1,0 +1,39 @@
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Analysis\process\process.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\process.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\CheckRemoteDebuggerPresentAPI\CheckRemoteDebuggerPresentAPI.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\CheckRemoteDebuggerPresentAPI.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\CloseHandle_InvalidHandle\CloseHandle_InvalidHandle.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\CloseHandle_InvalidHandle.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\HardwareBreakpoints\HardwareBreakpoints.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\HardwareBreakpoints.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\int2d_x64\Interrupt_0x2d.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Interrupt_0x2d.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\Interrupt_3\Interrupt_3.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Interrupt_3.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\IsDebuggerPresent\IsDebuggerPresent.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\IsDebuggerPresent.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\MemoryBreakpoints_PageGuard\MemoryBreakpoints_PageGuard.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\MemoryBreakpoints_PageGuard.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtQueryInformationProcess_ProcessDebugFlags\NtQueryInformationProcess_ProcessDebugFlags.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtQueryInformationProcess_ProcessDebugFlags.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtQueryObject_AllTypesInformation\NtQueryInformationProcess_ProcessDebugObject.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtQueryInformationProcess_ProcessDebugObject.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtQueryObject_AllTypesInformation\NtQueryInformationProcess_ProcessDebugPort.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtQueryInformationProcess_ProcessDebugPort.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtQueryObject_AllTypesInformation\NtQueryObject_AllTypesInformation.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtQueryObject_AllTypesInformation.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtQueryObject_AllTypesInformation\NtQueryObject_ObjectTypeInformation.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtQueryObject_ObjectTypeInformation.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtSetInformationThread_ThreadHideFromDebugger\NtSetInformationThread_ThreadHideFromDebugger.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtSetInformationThread_ThreadHideFromDebugger.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\NtYieldExecution\NtYieldExecution.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\NtYieldExecution.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\OutputDebugStringAPI\OutputDebugStringAPI.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\OutputDebugStringAPI.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\ParentProcess\ParentProcess.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\ParentProcess.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\PEB_BeingDebugged\PEB_BeingDebugged.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\PEB_BeingDebugged.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\ProcessHeap_Flags\ProcessHeap_Flags.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\ProcessHeap_Flags.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\ProcessHeap_Flags\ProcessHeap_ForceFlags.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\ProcessHeap_ForceFlags.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\ProcessHeap_Flags\ProcessHeap_NtGlobalFlag.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\ProcessHeap_NtGlobalFlag.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\SeDebugPrivilege\SeDebugPrivilege.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\SeDebugPrivilege.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\SetHandleInformation_API\SetHandleInformation_API.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\SetHandleInformation_API.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\SoftwareBreakpoints\SoftwareBreakpoints.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\SoftwareBreakpoints.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\TLS_callbacks\TLS_callbacks.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\TLS_callbacks.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Debug\UnhandledExceptionFilter_Handler\UnhandledExceptionFilter_Handler.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\UnhandledExceptionFilter_Handler.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Dump\ErasePEHeaderFromMemory\ErasePEHeaderFromMemory.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\ErasePEHeaderFromMemory.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti Dump\SizeOfImage\SizeOfImage.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\SizeOfImage.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\Generic\Generic.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Generic.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\Parallels\Parallels.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Parallels.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\Qemu\Qemu.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Qemu.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\VirtualBox\VirtualBox.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\VirtualBox.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\VirtualPC\VirtualPC.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\VirtualPC.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\VMWare\VMWare.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\VMWare.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\Wine\Wine.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Wine.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Anti VM\Xen\Xen.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Xen.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\main.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\main.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Shared\Common\Common.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Common.obj
+C:\Users\bulbul6295\Desktop\LoaderV1.0\Shared\Util\Utils.cpp;C:\Users\bulbul6295\Desktop\LoaderV1.0\LoaderV1.0\x64\Debug\Utils.obj
